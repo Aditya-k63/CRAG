@@ -1,0 +1,44 @@
+[
+  {
+    "id": 1,
+    "question": "What were the three main reasons for the founding of the Georgia colony?",
+    "ground_truth": "Defense (a buffer against Spanish Florida), economics (mercantilism, silk and wine production, markets for English goods) and philanthropy (a fresh start for imprisoned debtors and the worthy poor). Religious freedom for persecuted Protestants was a further motive.",
+    "expected_sources": ["georgia_colony.txt"],
+    "answerable": true
+  },
+  {
+    "id": 2,
+    "question": "What is a Python list comprehension?",
+    "ground_truth": "A single-expression way to build a list, e.g. [x * x for x in range(10)], where an expression is applied to every item and an optional if clause filters items.",
+    "expected_sources": ["python_basics.txt"],
+    "answerable": true
+  },
+  {
+    "id": 3,
+    "question": "How does a for loop work in Python?",
+    "ground_truth": "It iterates over any iterable one item at a time and runs the body once per item. break exits the loop early and continue skips the rest of the body for the current item.",
+    "expected_sources": ["python_basics.txt"],
+    "answerable": true
+  },
+  {
+    "id": 4,
+    "question": "What is the purpose of the continue statement?",
+    "ground_truth": "It skips the remaining statements in the loop body for the current iteration and moves on to the next item. It does not terminate the loop, unlike break.",
+    "expected_sources": ["python_basics.txt"],
+    "answerable": true
+  },
+  {
+    "id": 5,
+    "question": "Why did the Georgia trustees ban slavery in the colony's early years?",
+    "ground_truth": "The trustees, led by Oglethorpe's philanthropic vision, banned slavery, rum and lawyers in the early years; they wanted a colony of hard-working small farmers rather than plantation owners, though the ban was later lifted.",
+    "expected_sources": ["georgia_colony.txt"],
+    "answerable": true
+  },
+  {
+    "id": 6,
+    "question": "Who won the FIFA World Cup in 2010?",
+    "ground_truth": "This is not in the knowledge base. The agent should either refuse or clearly say the answer came from a web search.",
+    "expected_sources": [],
+    "answerable": false
+  }
+]
