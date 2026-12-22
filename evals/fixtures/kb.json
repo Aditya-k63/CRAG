@@ -1,0 +1,20 @@
+[
+  {
+    "source": "georgia_colony.txt",
+    "chunks": [
+      "The Georgia colony was founded in 1733 by James Oglethorpe and a group of English trustees. Its charter, granted by King George II, served as a buffer between the prosperous colony of South Carolina and Spanish Florida, which was seen as a military threat to the British colonies.",
+      "Economic motives for founding Georgia included mercantilism: the trustees hoped the colony would produce silk, wine and other goods that England otherwise imported, and provide new markets for English goods. Land grants were limited in size to encourage hard-working small farmers.",
+      "Philanthropic motives centered on giving England's imprisoned debtors and the 'worthy poor' a fresh start in the New World. Oglethorpe championed the colony, and the trustees banned slavery, rum and lawyers in its early years.",
+      "Religious freedom was another motive: the colony welcomed persecuted Protestants, including Salzburgers from Germany and Moravians, though Catholics were initially excluded for military reasons."
+    ]
+  },
+  {
+    "source": "python_basics.txt",
+    "chunks": [
+      "A list comprehension builds a list in a single expression: [x * x for x in range(10)] returns the squares of 0 through 9. The expression before `for` is applied to every item, and an optional `if` clause filters items.",
+      "A for loop iterates over any iterable, one item at a time: `for item in items:` runs the body once per item. Use `break` to exit the loop early and `continue` to skip the rest of the body for the current item and move to the next iteration.",
+      "The continue statement skips the remaining statements in the loop body for the current iteration and returns control to the loop header, which advances to the next item. It does not terminate the loop, unlike break.",
+      "A generator expression looks like a list comprehension with parentheses, (x * x for x in range(10)), but it yields items lazily instead of building the whole list in memory."
+    ]
+  }
+]

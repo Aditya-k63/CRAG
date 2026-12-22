@@ -136,11 +136,28 @@ All endpoints except `/` and `/health` require the `X-API-Key` header.
 
 ## Evaluation
 
+### Quick check (embedding-based)
+
 ```powershell
 python evaluate.py
 ```
 
 Scores faithfulness (hallucination check), answer relevance, and context precision on a fixed test set, then logs every run to the `rag_evaluations` table so you can track regressions over time.
+
+### RAGAS eval gate
+
+`evals/` runs the agent over a golden dataset and scores real RAGAS metrics
+(faithfulness, answer relevance, context precision/recall, factual correctness),
+plus retrieval ranking metrics, then gates the run against a committed baseline.
+
+```bash
+pip install -r requirements-evals.txt
+python -m evals.run_evals               # full run (needs DB + GROQ_API_KEY)
+python -m evals.run_evals --skip-ragas  # retrieval metrics only, no judge
+```
+
+A run fails when a metric drops by more than the configured tolerance or falls
+below its floor. See [`evals/README.md`](evals/README.md) for details.
 
 ## Roadmap
 
